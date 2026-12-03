@@ -1,10 +1,8 @@
 # Selected engineering and research projects
 
-Six public projects for reviewing my work as an ML Engineer, AI Engineer,
-Research Engineer or Software Engineer. The links below identify the source
-revision supporting each case study. They separate software contracts, recorded
-experiments and operational evidence; none establishes a verified production
-service or clinical qualification.
+Public projects and case studies for reviewing my work in ML engineering,
+AI systems and applied research. The links point to source revisions, recorded
+experiments and published project descriptions.
 
 | Project | Best evidence of | Review entry point |
 |---|---|---|
@@ -13,6 +11,7 @@ service or clinical qualification.
 | [Yandex Workspace MCP](#yandex-workspace-mcp) | Integration and permission engineering | Authorization and isolation tests |
 | [LLM Systems Lab](#llm-systems-lab) | Distributed training and inference mechanisms | Checkpoint and equivalence tests |
 | [TBMD](#tbmd) | Numerical methods and scientific reproducibility | Nested validation and claims audit |
+| [EPIFAT](#epifat) | Medical imaging software | Institutional descriptions and a CT/DICOM SEG tutorial |
 | [RuMed ICD benchmark](#rumed-icd-benchmark) | Comparative ML evaluation and negative results | Frozen splits, predictions and metrics |
 
 ## LocalDesk
@@ -175,6 +174,19 @@ claimed by these case studies.
 **Resume wording.** “Built a reproducible Russian ICD-coding benchmark with frozen
 splits, paired baseline comparisons and bootstrap intervals; reported negative
 LLM transfer results and clinical-validation limits.”
+
+## EPIFAT
+
+EPIFAT processes cardiac CT scans to segment epicardial adipose tissue and
+calculate its volume and CT attenuation. I developed the software as part of a
+research collaboration between the Cardiology Research Institute of Tomsk NRMC
+and Tomsk Polytechnic University. State registration of the computer program
+was recorded under No. 2025610317. [TPU project report](https://news.tpu.ru/news/tomskie-uchenye-sozdali-programmu-dlya-avtomaticheskogo-analiza-zhirovoy-tkani-serdtsa/) ·
+[Cardiology Research Institute project report](https://www.cardio-tomsk.ru/news/cifrovoj-proryv-tomskie-uchjonye-sozdali-programmu-dlja-avtomaticheskogo-analiza-zhirovoj-tkani-serdca).
+
+For a public example of my CT preprocessing work, see the separate
+[NCI Imaging Data Commons tutorial](https://github.com/ImagingDataCommons/IDC-Tutorials/blob/416e1a828f04ff777d4a37f720832246e520dfaa/notebooks/advanced_topics/ct_seg_to_tensors.ipynb) on aligned CT/DICOM SEG tensors
+and patient-level splits.
 
 ## How to read the evidence
 
