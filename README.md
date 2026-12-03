@@ -12,6 +12,20 @@
   <a href="mailto:denissamatov470@gmail.com"><img height="36" alt="Email" src="https://img.shields.io/badge/Email-0D9488?style=for-the-badge"></a>
 </p>
 
+## Start with a demo or benchmark
+
+| Area or project | What you can try or inspect |
+| --- | --- |
+| **AI Engineering** | [Agent Reliability Platform](https://github.com/denis-samatov/agent-reliability-platform/blob/main/docs/DEMO.md#run-the-local-demo) walks through human approval and crash recovery on a synthetic support request. [Scenario results](https://github.com/denis-samatov/agent-reliability-platform/blob/main/results/EVAL.md). |
+| **Scientific ML** | Read the [revised TBMD manuscript](https://github.com/denis-samatov/tensor-based-modal-decomposition-method/blob/main/docs/paper/README.md) and use the [reproducibility guide](https://github.com/denis-samatov/tensor-based-modal-decomposition-method/blob/main/REPRODUCIBILITY.md) to verify the stored sparse-sensing results. |
+| **Medical Imaging** | Read the [EPIFAT case study](docs/selected-projects.md#epifat) and open the [NCI CT/DICOM SEG tutorial](https://github.com/ImagingDataCommons/IDC-Tutorials/blob/416e1a828f04ff777d4a37f720832246e520dfaa/notebooks/advanced_topics/ct_seg_to_tensors.ipynb) on tensor alignment and patient-level splits. |
+| [**LocalDesk**](https://github.com/denis-samatov/localdesk) | Run a CPU text classifier that sends uncertain predictions for review. [Try two predictions](https://github.com/denis-samatov/localdesk#try-it-in-10-seconds). |
+| [**mcp-capguard**](https://github.com/denis-samatov/mcp-capguard) | Use pytest to check which tools an MCP server exposes. [Run the one-minute demo](https://github.com/denis-samatov/mcp-capguard#see-the-regression-in-one-minute). |
+| [**RuMed ICD benchmark**](https://github.com/denis-samatov/rumed-icd-llm) | Compare TF-IDF, prompting, retrieval, and LoRA on 822 held-out Russian clinical complaints. [See the results](https://github.com/denis-samatov/rumed-icd-llm#results). |
+| [**LLM Systems Lab**](https://github.com/denis-samatov/llm-systems-lab) | Inspect CPU benchmarks for distributed training, checkpoint recovery, and LLM inference. [Read the benchmark report](https://github.com/denis-samatov/llm-systems-lab/blob/main/results/REPORT.md). |
+
+[Engineering and research case studies](docs/selected-projects.md) · [Yandex Workspace MCP](https://github.com/denis-samatov/yandex-workspace-mcp) · [Agent architecture notebooks](https://github.com/denis-samatov/agentic-architectures) · [Traceable RAG case study](https://github.com/denis-samatov/llm-adviser-case-study)
+
 **Follow here on GitHub** for new releases, runnable demos, and evaluation results.
 
 **Latest releases**
@@ -20,19 +34,6 @@
 - [Agent Reliability Platform v0.1.0](https://github.com/denis-samatov/agent-reliability-platform/releases/tag/v0.1.0) — run the local SQLite demo and inspect its event log.
 - [SourceBoard v0.1.0](https://github.com/denis-samatov/sourceboard/releases/tag/v0.1.0) — try a local walkthrough from transcript search to a cited Markdown dossier.
 - [GitHub PR Radar v0.2.0](https://github.com/denis-samatov/github-pr-radar/releases/tag/v0.2.0) — turn stale pull requests, failed checks, and review signals into a Markdown triage report.
-
-## Start with a demo or benchmark
-
-| Project | What you can try or inspect |
-| --- | --- |
-| [**Agent Reliability Platform**](https://github.com/denis-samatov/agent-reliability-platform) | Inspect a tool-using agent with crash recovery, idempotent retries, and human approvals. [Read the scenario evaluation](https://github.com/denis-samatov/agent-reliability-platform/blob/main/results/EVAL.md). |
-| [**LocalDesk**](https://github.com/denis-samatov/localdesk) | Run a CPU text classifier that sends uncertain predictions for review. [Try two predictions](https://github.com/denis-samatov/localdesk#try-it-in-10-seconds). |
-| [**mcp-capguard**](https://github.com/denis-samatov/mcp-capguard) | Use pytest to check which tools an MCP server exposes. [Run the one-minute demo](https://github.com/denis-samatov/mcp-capguard#see-the-regression-in-one-minute). |
-| [**Tensor-Based Modal Decomposition**](https://github.com/denis-samatov/tensor-based-modal-decomposition-method) | Verify stored results for sparse sensing and reservoir-state reconstruction. [Open the reproducibility guide](https://github.com/denis-samatov/tensor-based-modal-decomposition-method/blob/main/REPRODUCIBILITY.md). |
-| [**RuMed ICD benchmark**](https://github.com/denis-samatov/rumed-icd-llm) | Compare TF-IDF, prompting, retrieval, and LoRA on 822 held-out Russian clinical complaints. [See the results](https://github.com/denis-samatov/rumed-icd-llm#results). |
-| [**LLM Systems Lab**](https://github.com/denis-samatov/llm-systems-lab) | Inspect CPU benchmarks for distributed training, checkpoint recovery, and LLM inference. [Read the benchmark report](https://github.com/denis-samatov/llm-systems-lab/blob/main/results/REPORT.md). |
-
-[Engineering and research case studies](docs/selected-projects.md) · [Yandex Workspace MCP](https://github.com/denis-samatov/yandex-workspace-mcp) · [Agent architecture notebooks](https://github.com/denis-samatov/agentic-architectures) · [Traceable RAG case study](https://github.com/denis-samatov/llm-adviser-case-study)
 
 ## Tech stack
 
@@ -71,7 +72,7 @@
 
 ## Research and collaboration
 
-My research includes **EPIFAT**, state-registered software for cardiac CT segmentation and epicardial fat radiomics (No. 2025610317), [cardiac MRI radiomics](https://jdigitaldiagnostics.com/DD/article/view/630602), and [tensor methods for sparse sensing](https://arxiv.org/abs/2607.09687).
+Read my [paper on cardiac MRI radiomics](https://jdigitaldiagnostics.com/DD/article/view/630602).
 
 For feedback, reproducibility reports, or collaboration on a project, open an issue in its repository.
 
