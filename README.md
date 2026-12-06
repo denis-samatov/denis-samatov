@@ -7,6 +7,7 @@
 <p align="center">
   <a href="Denis_Samatov_CV_ML_Engineer.pdf"><img height="36" alt="CV (PDF)" src="https://img.shields.io/badge/CV%20(PDF)-0D9488?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/denis-samatov/"><img height="36" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-10B981?style=for-the-badge"></a>
+  <a href="https://x.com/SamatovDS"><img height="36" alt="X" src="https://img.shields.io/badge/X-0D9488?style=for-the-badge&amp;logo=x&amp;logoColor=white"></a>
   <a href="https://orcid.org/0009-0000-1821-323X"><img height="36" alt="ORCID" src="https://img.shields.io/badge/ORCID-0D9488?style=for-the-badge&amp;logo=orcid&amp;logoColor=white"></a>
   <a href="https://scholar.google.com/citations?user=GvQy91AAAAAJ"><img height="36" alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-10B981?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white"></a>
   <a href="mailto:denissamatov470@gmail.com"><img height="36" alt="Email" src="https://img.shields.io/badge/Email-0D9488?style=for-the-badge"></a>
