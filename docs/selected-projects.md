@@ -1,6 +1,6 @@
 # Selected engineering and research projects
 
-Six public projects for reviewing my work as an ML Engineer, AI Engineer,
+Seven public projects for reviewing my work as an ML Engineer, AI Engineer,
 Research Engineer or Software Engineer. The links below identify the source
 revision supporting each case study. They separate software contracts, recorded
 experiments and operational evidence; none establishes a verified production
@@ -8,12 +8,23 @@ service or clinical qualification.
 
 | Project | Best evidence of | Review entry point |
 |---|---|---|
+| [Agent Reliability Platform](#agent-reliability-platform) | State recovery, idempotent retries and human approvals | Local SQLite demo and per-scenario evaluation |
 | [LocalDesk](#localdesk) | Applied ML, calibration and model lifecycle | Quality gates and immutable registry |
 | [mcp-capguard](#mcp-capguard) | A focused typed library with negative controls | Client-visible capability boundary |
 | [Yandex Workspace MCP](#yandex-workspace-mcp) | Integration and permission engineering | Authorization and isolation tests |
 | [LLM Systems Lab](#llm-systems-lab) | Distributed training and inference mechanisms | Checkpoint and equivalence tests |
 | [TBMD](#tbmd) | Numerical methods and scientific reproducibility | Nested validation and claims audit |
 | [RuMed ICD benchmark](#rumed-icd-benchmark) | Comparative ML evaluation and negative results | Frozen splits, predictions and metrics |
+
+## Agent Reliability Platform
+
+**Problem.** A worker can stop after a tool records a side effect and before the workflow records completion. Replaying the run must preserve the operation's outcome and any approval requirement.
+
+**Implementation.** A SQLite event log records workflow state. Recovery replays the log, retries with stable idempotency keys, and enforces human approval for selected actions.
+
+**Evidence.** The [local demo](https://github.com/denis-samatov/agent-reliability-platform/blob/b71eefb29582a655c3b135b0534fe8f8d6456737/docs/DEMO.md#run-the-local-demo) makes the event log inspectable. The [evaluation report](https://github.com/denis-samatov/agent-reliability-platform/blob/b71eefb29582a655c3b135b0534fe8f8d6456737/results/EVAL.md) publishes per-scenario outcomes across 21 synthetic scenarios, including failures and approvals. The rule planner reached 85% task completion and 100% on the report's recovery metric.
+
+**Scope.** These measurements cover the published synthetic workload and local implementation. An external tool must honor the idempotency key to make a repeated call safe.
 
 ## LocalDesk
 
